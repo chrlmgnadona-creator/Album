@@ -284,7 +284,7 @@
                     <div class="flex items-center gap-2.5 mb-3">
                         <span class="inline-block h-[1px] w-6 bg-gradient-to-r from-cyan-400 to-amber-400"></span>
                         <p class="font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-cyan-300">
-                            Visual Reference Collection &bull; 2 Examples Per Shot
+                            Visual Reference Collection &bull; 2 Photo Per Shot
                         </p>
                     </div>
 
